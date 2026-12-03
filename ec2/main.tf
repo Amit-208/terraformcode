@@ -15,7 +15,7 @@ provider "aws" {
 }
 
 resource "aws_instance" "app_server" {
-  ami           = "ami-02a81e6fef210ed9e"
+  ami           = "ami-07300d93018670078"
   instance_type = "t3.micro"
 
   tags = {
